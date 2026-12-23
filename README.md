@@ -3,6 +3,7 @@
 Entry for the make.fun bounty
 [Clean Hourly Solana Paper Bot Benchmark (Dec 23)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-06360413).
 
+![make.fun](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413.svg)
 ![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/Dimah28/makefun-clean-hourly-solana-20261223/rank.svg)
 ![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-06360413/Dimah28/makefun-clean-hourly-solana-20261223/reward.svg)
 
